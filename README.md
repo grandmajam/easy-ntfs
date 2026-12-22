@@ -15,7 +15,7 @@ This repository hosts Easy NTFS releases and the public issue tracker. The app's
 
 Download Easy NTFS from https://easy-ntfs.com/download. Each release is also published on the [Releases](https://github.com/grandmajam/easy-ntfs/releases) page of this repository.
 
-Move Easy NTFS to Applications and open it. The app guides you through enabling its extension and approving the permissions your Mac needs. The [installation guide](https://easy-ntfs.com/support#installation) covers the steps.
+Open the downloaded `.pkg` installer and follow its steps. macOS asks for your administrator password. Then open Easy NTFS from Applications. The app guides you through enabling its extension and approving the permissions your Mac needs. The [installation guide](https://easy-ntfs.com/support#installation) covers the steps.
 
 ## Trial and purchase
 
